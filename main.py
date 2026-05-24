@@ -20,6 +20,7 @@ SNOWFLAKE_CREDS = {
     'warehouse': os.environ.get('SNOWFLAKE_WAREHOUSE', 'COMPUTE_WH'),
     'database': os.environ.get('SNOWFLAKE_DATABASE', 'DEV_OLYMPICS_GOLD_DB'),
     'schema': os.environ.get('SNOWFLAKE_SCHEMA', 'GOLD')
+}
 
 # 3. Cargar el modelo entrenado en memoria al arrancar la API
 try:
